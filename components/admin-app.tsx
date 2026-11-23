@@ -257,6 +257,7 @@ export function AdminApp() {
             <option value="29-september-2026">Grup 29 September 2026</option>
             <option value="1-november-2026">Grup 1 November 2026</option>
             <option value="27-november-2026">Garuda 27 November 2026</option>
+            <option value="6-desember-2026">Grup 6 Desember 2026</option>
           </select></label>
 
           <div className="admin-divider" />

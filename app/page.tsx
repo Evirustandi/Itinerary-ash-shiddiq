@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import { ArrowRight, BookOpen, CalendarDays, MapPin, MessageCircle, Plane, Search, ShieldCheck } from 'lucide-react';
 import { useAmbientAudio } from '@/components/ambient-audio';
 import { PrayerTimes } from '@/components/prayer-times';
-import { itinerary1NovemberSeed, itinerary27NovemberSeed } from '@/lib/itinerary-data';
+import { itinerary1NovemberSeed, itinerary27NovemberSeed, itinerary6DecemberSeed } from '@/lib/itinerary-data';
 
 export default function WelcomePage() {
   const router = useRouter();
@@ -14,7 +14,7 @@ export default function WelcomePage() {
   const [groupQuery, setGroupQuery] = useState('');
   const [tripTitles, setTripTitles] = useState<Record<string, string>>({});
   // Only published-to-the-portal groups belong here; older hidden groups stay accessible by direct URL.
-  const visibleTrips = [itinerary27NovemberSeed, itinerary1NovemberSeed];
+  const visibleTrips = [itinerary6DecemberSeed, itinerary27NovemberSeed, itinerary1NovemberSeed];
   useEffect(() => {
     let active = true;
     async function refreshTitles() {
