@@ -38,7 +38,7 @@ export type ItineraryPayload = {
   departureAt: string;
   tripEndAt: string;
   departureLabel: string;
-  theme: 'emerald' | 'indigo' | 'saffron';
+  theme: 'emerald' | 'indigo' | 'saffron' | 'private';
   highlights?: string[];
   timezoneNote: string;
   notice: string;
@@ -718,7 +718,7 @@ export const itinerary19DecemberSeed: ItineraryPayload = {
   departureAt: '2026-12-19T10:00:00+07:00',
   tripEndAt: '2026-12-28T10:25:00+07:00',
   departureLabel: 'Sabtu, 19 Desember 2026',
-  theme: 'saffron',
+  theme: 'private',
   timezoneNote: 'Seluruh waktu mengikuti waktu setempat (WIB di Indonesia, AST di Arab Saudi). Program dapat berubah mengikuti kondisi di lapangan.',
   notice: 'Perjalanan privat 10 hari. Perhatikan arahan Tour Leader untuk titik kumpul dan perubahan waktu kegiatan di lapangan.',
   updatedAt: '2026-12-10T00:00:00.000Z',

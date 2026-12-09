@@ -248,6 +248,103 @@ body { background: var(--studio-cream); }
 .admin-shell:has(.admin-modal-backdrop) .admin-message { position: fixed; z-index: 120; right: 20px; bottom: 20px; left: 20px; max-width: 650px; margin: 0 auto; box-shadow: 0 16px 35px rgb(0 0 0 / 16%); }
 :where(button, a, input, select, textarea, summary):focus-visible { outline: 3px solid #b88a39; outline-offset: 3px; }
 
+/* Private journey — a quieter, more exclusive presentation without altering itinerary content. */
+.itinerary-theme-private {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 86% 5%, rgb(202 169 104 / 18%), transparent 25rem),
+    radial-gradient(circle at 2% 38%, rgb(59 92 82 / 16%), transparent 28rem),
+    linear-gradient(135deg, #f6f2e8 0%, #ece5d7 48%, #f8f5ee 100%);
+}
+.itinerary-theme-private .site-header { max-width: 1240px; }
+.itinerary-theme-private .live-pill { border-color: #cbb88d; background: rgb(255 253 247 / 80%); color: #5a695f; }
+.itinerary-theme-private .hero-grid {
+  grid-template-columns: minmax(0, 1.25fr) minmax(290px, .75fr);
+  gap: 0;
+  overflow: hidden;
+  margin-top: 26px;
+  border: 1px solid #aa9566;
+  border-radius: 24px;
+  background: #193b33;
+  box-shadow: 0 28px 80px rgb(26 45 37 / 17%);
+}
+.itinerary-theme-private .hero-panel {
+  min-height: 490px;
+  border: 0;
+  border-radius: 0;
+  background:
+    linear-gradient(115deg, rgb(8 39 32 / 98%), rgb(20 66 54 / 95%)),
+    #0f372e;
+  color: #fffaf0;
+  box-shadow: none;
+}
+.itinerary-theme-private .hero-panel::after {
+  right: -64px;
+  bottom: -68px;
+  width: 315px;
+  height: 315px;
+  border-color: rgb(225 192 120 / 19%);
+}
+.itinerary-theme-private .hero-panel h1 { max-width: 720px; color: #fff9ed; font-family: var(--studio-serif); }
+.itinerary-theme-private .hero-panel .hero-copy { color: #d6e0d9; }
+.itinerary-theme-private .hero-panel .eyebrow,
+.itinerary-theme-private .hero-panel .mini-label { color: #e2c37e; }
+.itinerary-theme-private .hero-panel .departure-date { color: #fff9ed; }
+.itinerary-theme-private .countdown-card { border-color: rgb(244 228 184 / 24%); }
+.itinerary-theme-private .countdown-number { color: #e7c77d; }
+.itinerary-theme-private .journey-facts-card {
+  border: 0;
+  border-left: 1px solid rgb(237 216 165 / 19%);
+  border-radius: 0;
+  background: #d2b06c;
+  color: #173c33;
+  box-shadow: none;
+}
+.itinerary-theme-private .journey-facts-card::before { opacity: .17; }
+.itinerary-theme-private .journey-facts-card .mini-label,
+.itinerary-theme-private .journey-flight small,
+.itinerary-theme-private .journey-facts-footer { color: #59451f; }
+.itinerary-theme-private .journey-flight { border-color: rgb(52 57 30 / 21%); }
+.itinerary-theme-private .journey-flight svg { color: #30594c; }
+.itinerary-theme-private .journey-flight strong { color: #193e34; }
+.itinerary-theme-private .focus-day-card { border-color: #c8b383; background: #fffdf8; box-shadow: 0 16px 38px rgb(43 47 33 / 8%); }
+.itinerary-theme-private .focus-day-heading a { background: #174a3d; }
+.itinerary-theme-private .focus-day-heading a:hover { background: #0e392f; }
+.itinerary-theme-private .day-badge { border-color: #d6b86f; background: #f8edcf; color: #755619; }
+.itinerary-theme-private .notice-card,
+.itinerary-theme-private .trip-highlights { border-color: #d4c093; background: rgb(255 253 247 / 91%); }
+.itinerary-theme-private .notice-icon { background: #f0dfb2; color: #71541b; }
+.itinerary-theme-private .trip-highlights p { color: #3c5149; }
+.itinerary-theme-private .trip-highlights svg { color: #9a732d; }
+.itinerary-theme-private .support-card { border-color: #d9ceb5; background: #fffdf8; }
+.itinerary-theme-private .contact-card,
+.itinerary-theme-private .flight-card { background: #143c32; }
+.itinerary-theme-private .support-icon { background: #f0e2c2; color: #805e1e; }
+.itinerary-theme-private .contact-card .support-icon { background: rgb(235 201 123 / 16%); color: #efca73; }
+.itinerary-theme-private .contact-card small { color: #e5c476; }
+.itinerary-theme-private .contact-card h3 { color: #fffaf0; }
+.itinerary-theme-private .section-heading h2 { color: #173d35; }
+.itinerary-theme-private .section-heading > span { background: #eee4cf; color: #715728; }
+.itinerary-theme-private .date-block,
+.itinerary-theme-private .city-filters button.active,
+.itinerary-theme-private .city-filters button:hover { background: #174a3d; }
+.itinerary-theme-private .day-card[open] { border-color: #b99a58; }
+.itinerary-theme-private .day-card[open] summary { background: #174a3d; }
+.itinerary-theme-private .event-dot { border-color: #b89142; box-shadow: 0 0 0 4px #fbf3df; }
+.itinerary-theme-private .event-row > time,
+.itinerary-theme-private .event-row small,
+.itinerary-theme-private .eyebrow,
+.itinerary-theme-private .mini-label,
+.itinerary-theme-private .day-title small { color: #907032; }
+.itinerary-theme-private .primary-link { background: #174a3d; color: #fffaf0; }
+.itinerary-theme-private .primary-link:hover { background: #0e392f; }
+
+@media (max-width: 760px) {
+  .itinerary-theme-private .hero-grid { grid-template-columns: 1fr; margin-top: 16px; border-radius: 20px; }
+  .itinerary-theme-private .journey-facts-card { border-top: 1px solid rgb(68 62 36 / 22%); border-left: 0; }
+  .itinerary-theme-private .hero-panel { min-height: 0; }
+}
+
 @media (max-width: 1000px) {
   .portal-benefits { grid-template-columns: 1fr 1fr 1fr; }
   .support-grid { grid-template-columns: 1fr 1fr; }
