@@ -713,7 +713,7 @@ export const itinerary6DecemberSeed: ItineraryPayload = {
 
 export const itinerary19DecemberSeed: ItineraryPayload = {
   tripSlug: '19-desember-2026',
-  tripName: 'Umrah Private 10 Hari 19 Desember',
+  tripName: 'Keluarga Bpk. H. Lukman Malik',
   dateRange: '19–28 Desember 2026',
   departureAt: '2026-12-19T10:00:00+07:00',
   tripEndAt: '2026-12-28T10:25:00+07:00',
@@ -729,7 +729,7 @@ export const itinerary19DecemberSeed: ItineraryPayload = {
   ],
   support: {
     tourLeader: { name: '', phone: '' },
-    mutawwif: { name: '', phone: '' },
+    mutawwif: { name: 'Ust. Abdullah', phone: '' },
     hotels: {
       makkah: { name: 'Marwah Rotana', address: '' },
       madinah: { name: 'The Venue Alharithia', address: '' },
